@@ -1,6 +1,7 @@
-출  처: 직접촬영
-촬영일: 2022년 7월 25일
-샘플갯수: 5472 x 3078
-차원갯수: 3(RGB)
+# 출  처: 직접촬영
+# 촬영일: 2022년 7월 25일
+# 샘플갯수: 1642 x 923
+  * 원본파일의 크기는 더 크나, 작업속도저하 우려로 size 조절
+# 차원갯수: 3(RGB)
 
-![PCA_DJI_0194](https://user-images.githubusercontent.com/116650952/198948713-f1b25f98-c695-4416-98ff-f99e0fd12a38.JPG)
+![크기변환_PCA_DJI_0194 - 복사본](https://user-images.githubusercontent.com/116650952/198949650-e195a1ea-1110-4890-a95c-5b261f319785.JPG)
